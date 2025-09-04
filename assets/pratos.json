@@ -1,0 +1,25 @@
+[
+    {
+    "id": 1,
+    "nome": "Prato ref 1",
+    "descricao": "prato PF de segunda feira.",
+    "imagem": "./prato1.jpg",
+    "preco": "20"
+    },
+    {
+    "id": 2,
+    "nome": "Prato ref 2",
+    "descricao": "prato PF de terca feira.",
+    "imagem": "./prato2.jpg",
+    "preco": "23"
+    },
+    {
+    "id": 3,
+    "nome": "Prato ref 3",
+    "descricao": "prato PF de quarta feira.",
+    "imagem": "./prato3.jpg",
+    "preco": "25"
+    }
+    
+   ]
+   
